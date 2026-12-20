@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSImage — Pixel & Curve Animation Studio</title>
+  <link id="dynamicFavicon" rel="icon" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://jsdelivr.net"></script>
+</head>
+<body>
+  <canvas id="appCanvas"></canvas>
+  <canvas id="cursorCanvas"></canvas>
+  <input type="file" id="fileImageInput" accept="image/*">
+  <input type="file" id="fileVideoInput" accept="video/*,image/gif">
+  <input type="file" id="fileJsonInput" accept=".json,application/json">
+
+  <script src="i18n.js"></script>
+  <script src="engine.js"></script>
+  <script src="render.js"></script>
+  <script src="modals.js"></script>
+  <script src="events.js"></script>
+</body>
+</html>
